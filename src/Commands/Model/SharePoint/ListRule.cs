@@ -21,16 +21,22 @@ namespace PnP.PowerShell.Commands.Model.SharePoint
 		public string Title { get; set; }
 
 		/// <summary>
-		/// The description of the rule
+		/// The TriggerType of the rule
 		/// </summary>
-		[JsonPropertyName("description")]
-		public string Description { get; set; }
+		[JsonPropertyName("triggerType")]
+		public Enums.ListRuleTriggerType TriggerType { get; set; }
+
+		/// <summary>
+		/// The ActionType of the rule
+		/// </summary>
+		[JsonPropertyName("actionType")]
+		public Enums.ListRuleActionType ActionType { get; set; }
 
 		/// <summary>
 		/// Whether the rule is enabled or disabled
 		/// </summary>
-		[JsonPropertyName("isEnabled")]
-		public bool IsEnabled { get; set; }
+		[JsonPropertyName("isActive")]
+		public bool IsActive { get; set; }
 
 		/// <summary>
 		/// The trigger conditions for the rule
@@ -47,7 +53,7 @@ namespace PnP.PowerShell.Commands.Model.SharePoint
 		/// <summary>
 		/// The creation date of the rule
 		/// </summary>
-		[JsonPropertyName("createdDate")]
+		[JsonPropertyName("createDate")]
 		public DateTime? CreatedDate { get; set; }
 
 		/// <summary>

@@ -36,8 +36,8 @@ namespace PnP.PowerShell.Commands.Rules
 			try
 			{
 				// Call the GetAllRules endpoint
-				var endpoint = $"web/lists(guid'{list.Id}')/GetAllRules";
-				var response = RestHelper.ExecutePostRequest(ClientContext, endpoint, "{}");
+				var endpoint = $"web/lists(guid'{list.Id}')/GetAllRules()";
+				var response = RestHelper.ExecutePostRequest(ClientContext, endpoint, "");
 				var responseContent = response.Content.ReadAsStringAsync().GetAwaiter().GetResult();
 
 				// Parse the response
